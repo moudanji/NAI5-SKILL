@@ -1,3 +1,7 @@
+12.29更新了新的SKILL，叫做nai5-prompt-plus,之前做的SKILL是叫做某单机游戏爱好者的NAI5 SKILL
+新的SKILL 不再使用角色分区，而是使用D站的tag和自然语言进行精确描述，这种写法似乎更适合多人成人内容，！！警告，使用此SKILL会去D站核对提示词是否能用D站的短tag描述，来确保提示词写的足够简洁。所以，这会极度消耗token！！如果你不喜欢这样的写法，建议用之前的 某单机游戏爱好者的NAI5 SKILL
+
+以下是之前做的SKILL 
 本SKILL的通用构思和通用写法部分，参考了Miint-Sunny制作的https://github.com/Miint-Sunny/nai5-prompting
 涉及到多人，站位相关的部分，以及漫画制作，图片反推，复杂构图的部分，由B站和PIXIV上的 某单机游戏爱好者整理制作。
 如有问题，请去  https://discord.gg/hh8cHUCHCh   或者QQ群 1067312194  反馈
